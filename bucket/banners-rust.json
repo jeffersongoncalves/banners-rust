@@ -1,0 +1,32 @@
+{
+  "version": "0.1.0",
+  "description": "Generate banner images for your projects with the banners.beyondco.de service, with saved defaults and optional resizing.",
+  "homepage": "https://github.com/jeffersongoncalves/banners-rust",
+  "license": "MIT",
+  "notes": "Installs as `banners`. Run `composer global remove jeffersongoncalves/banners-cli` first if you have the PHP version.",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/jeffersongoncalves/banners-rust/releases/download/0.1.0/banners-rust-0.1.0-x86_64-pc-windows-msvc.zip",
+      "hash": ""
+    },
+    "arm64": {
+      "url": "https://github.com/jeffersongoncalves/banners-rust/releases/download/0.1.0/banners-rust-0.1.0-aarch64-pc-windows-msvc.zip",
+      "hash": ""
+    }
+  },
+  "bin": "banners.exe",
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/jeffersongoncalves/banners-rust/releases/download/$version/banners-rust-$version-x86_64-pc-windows-msvc.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/jeffersongoncalves/banners-rust/releases/download/$version/banners-rust-$version-aarch64-pc-windows-msvc.zip"
+      }
+    },
+    "hash": {
+      "url": "$url.sha256"
+    }
+  }
+}
