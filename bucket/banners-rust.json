@@ -7,11 +7,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/jeffersongoncalves/banners-rust/releases/download/0.1.0/banners-rust-0.1.0-x86_64-pc-windows-msvc.zip",
-      "hash": ""
+      "hash": "6250819006838bde89dce99eed9e1825bd41889797bc58c41773e2e9429b10b1"
     },
     "arm64": {
       "url": "https://github.com/jeffersongoncalves/banners-rust/releases/download/0.1.0/banners-rust-0.1.0-aarch64-pc-windows-msvc.zip",
-      "hash": ""
+      "hash": "149aeaa12103c549fd4b03318befbb4a45131ecfe9eb16c593e1bbe0f5fcd116"
     }
   },
   "bin": "banners.exe",
